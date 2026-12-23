@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/tasks-274%20general%20%2B%2026%20multimodal-2f6fde.svg" alt="Tasks">
   <img src="https://img.shields.io/badge/harnesses-7-5b3fd1.svg" alt="Harnesses">
   <img src="https://img.shields.io/badge/python-3.10%2B-3776ab.svg" alt="Python 3.10+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
 </p>
 
 <p align="center">
@@ -154,3 +155,13 @@ If you use Harness-Bench, please cite:
   url     = {https://arxiv.org/abs/2605.27922}
 }
 ```
+
+## License
+
+Unless otherwise noted, the [Apache License 2.0](LICENSE) covers the Harness-Bench
+framework, harness adapters, and original content in `tasks/` and
+`multimodal-tasks/`, including hidden tests and ground truth.
+
+Third-party materials and separately licensed assets retain their own terms.
+See, for example, the [fixture license for task 267](tasks/267-eldercare-research-evidence-report/workspace/input/LICENSE.txt)
+and the [Mind2Web attribution for task 269](tasks/269-constrained-shopping-cart-update/tests/ground_truth/legacy/fixtures/ATTRIBUTION.md).

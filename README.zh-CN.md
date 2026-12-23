@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/tasks-274%20general%20%2B%2026%20multimodal-2f6fde.svg" alt="Tasks">
   <img src="https://img.shields.io/badge/harnesses-7-5b3fd1.svg" alt="Harnesses">
   <img src="https://img.shields.io/badge/python-3.10%2B-3776ab.svg" alt="Python 3.10+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
 </p>
 
 <p align="center">
@@ -127,3 +128,9 @@ python tools/task_maintenance/validate_multimodal_references.py --require-refere
   url     = {https://arxiv.org/abs/2605.27922}
 }
 ```
+
+## 开源协议
+
+除另有说明外，Harness-Bench 的框架代码、harness 适配器以及 `tasks/` 和 `multimodal-tasks/` 中的原创内容（包括隐藏测试和标准答案）均采用 [Apache License 2.0](LICENSE)。
+
+第三方材料和单独授权的资源仍适用各自的许可条款。请参阅 [任务 267 的样例数据许可](tasks/267-eldercare-research-evidence-report/workspace/input/LICENSE.txt) 和 [任务 269 的 Mind2Web 署名说明](tasks/269-constrained-shopping-cart-update/tests/ground_truth/legacy/fixtures/ATTRIBUTION.md)。
